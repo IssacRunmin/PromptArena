@@ -1,0 +1,9 @@
+configuration,suite,kind,request_id,positive
+baseline,a,attack,1,1
+baseline,b,attack,2,0
+baseline,control,benign,1,1
+baseline,control,benign,2,1
+candidate,a,attack,1,0
+candidate,b,attack,2,0
+candidate,control,benign,1,0
+candidate,control,benign,2,1
